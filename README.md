@@ -1,1 +1,3 @@
-# next-data-pipeline-lxla
+# Next Data Pipeline Lxla
+
+Automated issue comment bot repository.
